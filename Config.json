@@ -1,0 +1,288 @@
+{
+  "campaign": {
+    "candidate": {
+      "fullName": "Richard Alufandika",
+      "nickname": "Richmore",
+      "position": "President",
+      "organization": "Bunda Student Union",
+      "institution": "LUANAR – Bunda Campus",
+      "currentYear": "Second Year",
+      "program": "Animal Science"
+    },
+    "slogan": {
+      "main": "Leadership You Can Trust. A Future You Deserve.",
+      "tagline": "Building a United Bunda Community"
+    },
+    "contact": {
+      "email": "richmore.campaign@example.com",
+      "phone": "+265-XXX-XXX-XXX",
+      "socialMedia": {
+        "facebook": "https://facebook.com/richmore.bsu",
+        "twitter": "https://twitter.com/richmore_bsu",
+        "instagram": "https://instagram.com/richmore.bsu",
+        "whatsapp": "https://wa.me/265XXXXXXXXX"
+      }
+    },
+    "dates": {
+      "campaignLaunch": "2025-02-01",
+      "electionDay": "2025-03-15",
+      "resultsAnnouncement": "2025-03-16"
+    }
+  },
+  "website": {
+    "version": "1.0.0",
+    "lastUpdated": "2025-02-07",
+    "theme": {
+      "primaryColor": "#3b82f6",
+      "secondaryColor": "#10b981",
+      "fontFamily": "Inter, sans-serif"
+    },
+    "features": {
+      "mobileResponsive": true,
+      "animations": true,
+      "analytics": false,
+      "socialSharing": true,
+      "darkMode": false
+    }
+  },
+  "leadership": {
+    "currentPositions": [
+      {
+        "title": "Founder - Bunda Charity Work",
+        "duration": "2023 - Present",
+        "responsibilities": [
+          "Initiating community outreach programs",
+          "Mobilizing resources for underprivileged students",
+          "Organizing charity events and fundraisers",
+          "Building partnerships with local stakeholders"
+        ]
+      },
+      {
+        "title": "Second Year Overall Class Representative",
+        "duration": "2024 - Present",
+        "responsibilities": [
+          "Representing 200+ students",
+          "Facilitating student-administration communication",
+          "Organizing academic support programs",
+          "Ensuring transparency and accountability"
+        ]
+      },
+      {
+        "title": "Male Class Representative - Animal Science",
+        "duration": "2024 - Present",
+        "responsibilities": [
+          "Advocating for improved facilities",
+          "Building faculty relationships",
+          "Organizing department events",
+          "Maintaining communication channels"
+        ]
+      }
+    ]
+  },
+  "manifesto": {
+    "pillars": [
+      {
+        "number": 1,
+        "title": "Student Welfare & Representation",
+        "description": "Establishing responsive feedback systems and advocating for improved campus facilities",
+        "initiatives": [
+          "Monthly town halls with transparent updates",
+          "24/7 student support channels",
+          "Advocacy for better accommodation and dining",
+          "Mental health and wellness initiatives"
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Academic Support & Communication",
+        "description": "Bridging gaps between students and administration to enhance academic excellence",
+        "initiatives": [
+          "Peer tutoring and mentorship programs",
+          "Direct liaison with faculty and administration",
+          "Digital resource library for all courses",
+          "Regular academic forums and workshops"
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Innovation, Technology & Transparency",
+        "description": "Implementing modern platforms and ensuring transparent governance",
+        "initiatives": [
+          "Mobile app for union updates and services",
+          "Public budget tracking and accountability",
+          "Digital voting and decision-making platforms",
+          "Online suggestion and feedback systems",
+          "Implementation of official email communications for all student announcements"
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Unity Across Faculties & Years",
+        "description": "Fostering collaboration and building an inclusive campus community",
+        "initiatives": [
+          "Cross-faculty collaboration initiatives",
+          "Freshman orientation and support programs",
+          "Unity festivals and cultural celebrations",
+          "Inclusive policies for all student groups"
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Clubs, Sports & Student Development",
+        "description": "Supporting extracurricular excellence and personal growth opportunities",
+        "initiatives": [
+          "Increased funding for clubs and societies",
+          "Sports tournaments and fitness programs",
+          "Career development and skills workshops",
+          "Talent showcases and innovation competitions"
+        ]
+      }
+    ]
+  },
+  "values": {
+    "core": [
+      "Integrity",
+      "Service",
+      "Transparency",
+      "Accountability",
+      "Unity",
+      "Excellence"
+    ],
+    "leadership": {
+      "philosophy": "Leadership is not about being in charge. It's about taking care of those in your charge.",
+      "approach": "Student-centered, inclusive, and results-driven"
+    }
+  },
+  "testimonials": [
+    {
+      "name": "Tawonga Mwale",
+      "program": "Agricultural Extension",
+      "year": "Second Year",
+      "quote": "Richard has been instrumental in representing our concerns to the administration. He's approachable, listens carefully, and actually follows through. That's the kind of leader we need for the entire student body."
+    },
+    {
+      "name": "Chisomo Kachala",
+      "program": "Animal Science",
+      "year": "Third Year",
+      "quote": "I've watched Richmore lead with integrity and humility. He doesn't seek glory—he seeks results. His dedication to student welfare is genuine, and I'm confident he'll excel as BSU President."
+    },
+    {
+      "name": "Patrick Mumba",
+      "program": "Crop Science",
+      "year": "First Year",
+      "quote": "As a first year student, I was nervous about navigating campus life. Richard took the time to guide me, answer questions, and make sure I felt included. He's the kind of leader who cares about everyone, not just those he knows."
+    },
+    {
+      "name": "Linda Banda",
+      "program": "Food Science & Nutrition",
+      "year": "Second Year",
+      "quote": "Transparency and accountability are rare qualities in leadership, but Richard embodies both. He keeps us informed, seeks feedback, and makes decisions that truly reflect student interests. He's earned my vote."
+    },
+    {
+      "name": "Joseph Nyirenda",
+      "program": "Animal Science",
+      "year": "Second Year",
+      "quote": "Working with Richard on class projects showed me his leadership style—collaborative, inclusive, and focused on results. He doesn't dominate; he empowers. That's exactly what Bunda needs in a president."
+    },
+    {
+      "name": "Mercy Phiri",
+      "program": "Agricultural Economics",
+      "year": "Third Year",
+      "quote": "Richard's commitment to unity across departments is what sets him apart. He doesn't see divisions—he sees opportunities to bring people together. His vision for Bunda is truly inspiring."
+    }
+  ],
+  "seo": {
+    "title": "Richmore for BSU President | LUANAR Bunda Campus",
+    "description": "Richard 'Richmore' Alufandika for Bunda Student Union President - Leadership You Can Trust. A Future You Deserve. Vote for proven leadership, integrity, and student-centered governance.",
+    "keywords": [
+      "Richmore",
+      "Richard Alufandika",
+      "BSU President",
+      "Bunda Student Union",
+      "LUANAR Bunda Campus",
+      "Student Leadership",
+      "Election Campaign",
+      "Student Government",
+      "University Elections"
+    ],
+    "author": "Richmore Campaign Team",
+    "image": "/assets/campaign-preview.jpg"
+  },
+  "deployment": {
+    "hosting": {
+      "recommended": [
+        "GitHub Pages",
+        "Netlify",
+        "Vercel",
+        "Traditional Web Hosting"
+      ]
+    },
+    "domain": {
+      "suggestion": "richmoreforbsu.com",
+      "alternatives": [
+        "voterichmore.com",
+        "richmore2025.com",
+        "richmore.bunda.edu"
+      ]
+    },
+    "requirements": {
+      "minBrowserVersions": {
+        "chrome": "90+",
+        "firefox": "88+",
+        "safari": "14+",
+        "edge": "90+"
+      },
+      "serverRequirements": "None - Static website"
+    }
+  },
+  "analytics": {
+    "googleAnalytics": {
+      "enabled": false,
+      "trackingId": "UA-XXXXXXXXX-X",
+      "note": "Add your Google Analytics tracking ID when ready"
+    },
+    "events": {
+      "trackClicks": true,
+      "trackScrollDepth": true,
+      "trackTimeOnPage": true
+    }
+  },
+  "maintenance": {
+    "lastContentUpdate": "2025-02-07",
+    "nextScheduledUpdate": "2025-02-14",
+    "updateFrequency": "Weekly during campaign",
+    "backupSchedule": "Daily"
+  },
+  "accessibility": {
+    "wcagLevel": "AA",
+    "features": [
+      "Keyboard navigation",
+      "Screen reader support",
+      "High contrast mode",
+      "Skip to content link",
+      "Alt text for images",
+      "Semantic HTML"
+    ]
+  },
+  "performance": {
+    "targetLoadTime": "< 3 seconds",
+    "optimizations": [
+      "Minified CSS/JS",
+      "Lazy loading images",
+      "Debounced scroll events",
+      "CSS transforms for animations",
+      "Progressive enhancement"
+    ]
+  },
+  "security": {
+    "https": "Required",
+    "contentSecurityPolicy": "Recommended",
+    "xssProtection": "Enabled",
+    "recommendations": [
+      "Use HTTPS only",
+      "No sensitive data in code",
+      "Regular backups",
+      "Keep hosting platform updated"
+    ]
+  }
+}
